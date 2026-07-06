@@ -1,0 +1,1 @@
+Hello! This is the content of input1.txt."/n"This text is added from append.txt. Date & Time: 4/7/2026, 2:47:05 pm

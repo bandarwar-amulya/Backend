@@ -1,0 +1,2 @@
+Hello, this is the content of input.txt.
+Welcome to Node.js File System.
